@@ -1,0 +1,68 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Bases de datos ---
+stage_old.db
+config_destino.ini
+config_origen.ini
+01_staging_and_map.sql
+stage_old_manifest_20260130_111240.json
+exports_csv/
+# Distribución / Empaquetado
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Entornos Virtuales (Virtual Envs) ---
+# Nombres comunes para entornos
+venv/
+env/
+ENV/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Anaconda ---
+.conda
+# A veces es util ignorar el archivo de exportacion si tiene rutas absolutas,
+# pero generalmente se recomienda comitear un environment.yml limpio.
+
+# --- Configuración de IDEs (Opcional pero recomendado) ---
+.vscode/
+.idea/
+
+# --- Sistema Operativo ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Variables de Entorno y Secretos (¡IMPORTANTE!) ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Logs ---
+*.log
